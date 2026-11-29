@@ -9,6 +9,7 @@ Datos actualizados tras la **jornada 9** (falta por jugarse SBA–Badajoz).
   Pestañas: Resumen, Esta semana, Próximo rival (scouting de Getafe), Grupo A, Grupo B, Actas, Tiro (mapa de calor), Jugadores, Fichas y Fuentes.
 - `datos/`: los datos de partida en CSV.
   - `grupoA_jornada9.csv` (y `grupoA_jornada8.csv`): totales de los 14 equipos (contrastados con la tabla de medias por equipo de la FEB).
+  - `calendario_grupoA.csv`: calendario completo del Grupo A (jornadas 1–26, fecha, local y visitante), y el PDF oficial `calendario_segunda_feb_2026_27.pdf` (grupos A y B, Copa en enero 2027, playoffs del 17 de abril al 22 de mayo de 2027).
   - `resultados.csv` y `clasificacion.csv`: resultados por jornada y clasificación (J1–J4 y J9 oficiales; J5–J8 calculadas con los resultados).
   - `melilla_partidos.csv`: partidos de Melilla.
   - `jugadores_melilla_liga.csv`: estadísticas acumuladas de liga de los jugadores de Melilla.

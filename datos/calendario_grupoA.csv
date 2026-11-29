@@ -1,0 +1,183 @@
+jornada,fecha,local,visitante
+1,03/10,Algeciras,Badajoz
+1,03/10,Jaén,Getafe
+1,03/10,Leonesa,Morón
+1,03/10,Ponferrada,SBA
+1,03/10,Toledo,Cáceres
+1,03/10,Tres Cantos,Estudiantes
+1,03/10,Valladolid,Melilla
+2,10/10,Badajoz,Jaén
+2,10/10,Cáceres,Algeciras
+2,10/10,Estudiantes,Toledo
+2,10/10,Getafe,Valladolid
+2,10/10,Melilla,Ponferrada
+2,10/10,Morón,Tres Cantos
+2,10/10,SBA,Leonesa
+3,17/10,Estudiantes,Morón
+3,17/10,Jaén,Cáceres
+3,17/10,Leonesa,Melilla
+3,17/10,Ponferrada,Getafe
+3,17/10,Toledo,Algeciras
+3,17/10,Tres Cantos,SBA
+3,17/10,Valladolid,Badajoz
+4,24/10,Algeciras,Jaén
+4,24/10,Badajoz,Ponferrada
+4,24/10,Cáceres,Valladolid
+4,24/10,Getafe,Leonesa
+4,24/10,Melilla,Tres Cantos
+4,24/10,Morón,Toledo
+4,24/10,SBA,Estudiantes
+5,31/10,Estudiantes,Melilla
+5,31/10,Leonesa,Badajoz
+5,31/10,Morón,SBA
+5,31/10,Ponferrada,Cáceres
+5,31/10,Toledo,Jaén
+5,31/10,Tres Cantos,Getafe
+5,31/10,Valladolid,Algeciras
+6,07/11,Algeciras,Ponferrada
+6,07/11,Badajoz,Tres Cantos
+6,07/11,Cáceres,Leonesa
+6,07/11,Getafe,Estudiantes
+6,07/11,Jaén,Valladolid
+6,07/11,Melilla,Morón
+6,07/11,SBA,Toledo
+7,14/11,Estudiantes,Badajoz
+7,14/11,Leonesa,Algeciras
+7,14/11,Morón,Getafe
+7,14/11,Ponferrada,Jaén
+7,14/11,SBA,Melilla
+7,14/11,Toledo,Valladolid
+7,14/11,Tres Cantos,Cáceres
+8,21/11,Algeciras,Tres Cantos
+8,21/11,Badajoz,Morón
+8,21/11,Cáceres,Estudiantes
+8,21/11,Getafe,SBA
+8,21/11,Jaén,Leonesa
+8,21/11,Melilla,Toledo
+8,21/11,Valladolid,Ponferrada
+9,28/11,Estudiantes,Algeciras
+9,28/11,Leonesa,Valladolid
+9,28/11,Melilla,Getafe
+9,28/11,Morón,Cáceres
+9,28/11,SBA,Badajoz
+9,28/11,Toledo,Ponferrada
+9,28/11,Tres Cantos,Jaén
+10,05/12,Algeciras,Morón
+10,05/12,Badajoz,Melilla
+10,05/12,Cáceres,SBA
+10,05/12,Getafe,Toledo
+10,05/12,Jaén,Estudiantes
+10,05/12,Ponferrada,Leonesa
+10,05/12,Valladolid,Tres Cantos
+11,12/12,Estudiantes,Valladolid
+11,12/12,Getafe,Badajoz
+11,12/12,Melilla,Cáceres
+11,12/12,Morón,Jaén
+11,12/12,SBA,Algeciras
+11,12/12,Toledo,Leonesa
+11,12/12,Tres Cantos,Ponferrada
+12,19/12,Algeciras,Melilla
+12,19/12,Cáceres,Getafe
+12,19/12,Jaén,SBA
+12,19/12,Leonesa,Tres Cantos
+12,19/12,Ponferrada,Estudiantes
+12,19/12,Toledo,Badajoz
+12,19/12,Valladolid,Morón
+13,03/01,Badajoz,Cáceres
+13,03/01,Estudiantes,Leonesa
+13,03/01,Getafe,Algeciras
+13,03/01,Melilla,Jaén
+13,03/01,Morón,Ponferrada
+13,03/01,SBA,Valladolid
+13,03/01,Tres Cantos,Toledo
+14,09/01,Badajoz,Algeciras
+14,09/01,Cáceres,Toledo
+14,09/01,Estudiantes,Tres Cantos
+14,09/01,Getafe,Jaén
+14,09/01,Melilla,Valladolid
+14,09/01,Morón,Leonesa
+14,09/01,SBA,Ponferrada
+15,16/01,Algeciras,Cáceres
+15,16/01,Jaén,Badajoz
+15,16/01,Leonesa,SBA
+15,16/01,Ponferrada,Melilla
+15,16/01,Toledo,Estudiantes
+15,16/01,Tres Cantos,Morón
+15,16/01,Valladolid,Getafe
+16,30/01,Algeciras,Toledo
+16,30/01,Badajoz,Valladolid
+16,30/01,Cáceres,Jaén
+16,30/01,Getafe,Ponferrada
+16,30/01,Melilla,Leonesa
+16,30/01,Morón,Estudiantes
+16,30/01,SBA,Tres Cantos
+17,06/02,Estudiantes,SBA
+17,06/02,Jaén,Algeciras
+17,06/02,Leonesa,Getafe
+17,06/02,Ponferrada,Badajoz
+17,06/02,Toledo,Morón
+17,06/02,Tres Cantos,Melilla
+17,06/02,Valladolid,Cáceres
+18,13/02,Algeciras,Valladolid
+18,13/02,Badajoz,Leonesa
+18,13/02,Cáceres,Ponferrada
+18,13/02,Getafe,Tres Cantos
+18,13/02,Jaén,Toledo
+18,13/02,Melilla,Estudiantes
+18,13/02,SBA,Morón
+19,20/02,Estudiantes,Getafe
+19,20/02,Leonesa,Cáceres
+19,20/02,Morón,Melilla
+19,20/02,Ponferrada,Algeciras
+19,20/02,Toledo,SBA
+19,20/02,Tres Cantos,Badajoz
+19,20/02,Valladolid,Jaén
+20,27/02,Algeciras,Leonesa
+20,27/02,Badajoz,Estudiantes
+20,27/02,Cáceres,Tres Cantos
+20,27/02,Getafe,Morón
+20,27/02,Jaén,Ponferrada
+20,27/02,Melilla,SBA
+20,27/02,Valladolid,Toledo
+21,06/03,Estudiantes,Cáceres
+21,06/03,Leonesa,Jaén
+21,06/03,Morón,Badajoz
+21,06/03,Ponferrada,Valladolid
+21,06/03,SBA,Getafe
+21,06/03,Toledo,Melilla
+21,06/03,Tres Cantos,Algeciras
+22,13/03,Algeciras,Estudiantes
+22,13/03,Badajoz,SBA
+22,13/03,Cáceres,Morón
+22,13/03,Getafe,Melilla
+22,13/03,Jaén,Tres Cantos
+22,13/03,Ponferrada,Toledo
+22,13/03,Valladolid,Leonesa
+23,20/03,Estudiantes,Jaén
+23,20/03,Leonesa,Ponferrada
+23,20/03,Melilla,Badajoz
+23,20/03,Morón,Algeciras
+23,20/03,SBA,Cáceres
+23,20/03,Toledo,Getafe
+23,20/03,Tres Cantos,Valladolid
+24,27/03,Algeciras,SBA
+24,27/03,Badajoz,Getafe
+24,27/03,Cáceres,Melilla
+24,27/03,Jaén,Morón
+24,27/03,Leonesa,Toledo
+24,27/03,Ponferrada,Tres Cantos
+24,27/03,Valladolid,Estudiantes
+25,03/04,Badajoz,Toledo
+25,03/04,Estudiantes,Ponferrada
+25,03/04,Getafe,Cáceres
+25,03/04,Melilla,Algeciras
+25,03/04,Morón,Valladolid
+25,03/04,SBA,Jaén
+25,03/04,Tres Cantos,Leonesa
+26,10/04,Algeciras,Getafe
+26,10/04,Cáceres,Badajoz
+26,10/04,Jaén,Melilla
+26,10/04,Leonesa,Estudiantes
+26,10/04,Ponferrada,Morón
+26,10/04,Toledo,Tres Cantos
+26,10/04,Valladolid,SBA
