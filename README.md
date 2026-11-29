@@ -1,19 +1,19 @@
 # RStats · Melilla Ciudad del Deporte
 
 Web de estadística avanzada para el cuerpo técnico del Melilla Ciudad del Deporte (Segunda FEB 2026/27, Grupo A).
-Datos actualizados tras la **jornada 8** (Getafe y SBA con 7 partidos: su partido se aplazó).
+Datos actualizados tras la **jornada 9** (falta por jugarse SBA–Badajoz).
 
 ## Contenido
 
 - `index.html`: la web completa en un solo archivo. Funciona sin conexión: se abre con doble clic en cualquier navegador.
   Pestañas: Resumen, Esta semana, Próximo rival (scouting de Getafe), Grupo A, Grupo B, Actas, Tiro (mapa de calor), Jugadores, Fichas y Fuentes.
 - `datos/`: los datos de partida en CSV.
-  - `grupoA_jornada8.csv`: totales de los 14 equipos (contrastados con la tabla de medias por equipo de la FEB).
-  - `resultados.csv` y `clasificacion.csv`: resultados por jornada y clasificación (J1–J4 oficiales; J5–J8 calculadas con los resultados).
+  - `grupoA_jornada9.csv` (y `grupoA_jornada8.csv`): totales de los 14 equipos (contrastados con la tabla de medias por equipo de la FEB).
+  - `resultados.csv` y `clasificacion.csv`: resultados por jornada y clasificación (J1–J4 y J9 oficiales; J5–J8 calculadas con los resultados).
   - `melilla_partidos.csv`: partidos de Melilla.
   - `jugadores_melilla_liga.csv`: estadísticas acumuladas de liga de los jugadores de Melilla.
-  - `tiros_melilla.csv`: tiros de Melilla leídos de los gráficos de tiro de la FEB (J7 y J8), en metros respecto al aro (x lateral, y hacia el centro del campo).
-  - `grupoB_jornada8.csv`: totales de los 14 equipos del Grupo B tras la jornada 8 (referencia).
+  - `tiros_melilla.csv`: tiros de Melilla leídos de los gráficos de tiro de la FEB (J7, J8 y J9; tiros de 2 tapados junto al aro completados con el acta), en metros respecto al aro (x lateral, y hacia el centro del campo).
+  - `grupoB_jornada9.csv` (y `grupoB_jornada8.csv`): totales de los 14 equipos del Grupo B (referencia).
 
 ## Publicarla como página web (GitHub Pages)
 
