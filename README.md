@@ -1,7 +1,7 @@
 # RStats · Melilla Ciudad del Deporte
 
 Web de estadística avanzada para el cuerpo técnico del Melilla Ciudad del Deporte (Segunda FEB 2026/27, Grupo A).
-Datos actualizados tras la **jornada 11** (provisional: faltan Leonesa–Valladolid de la J9, Valladolid–Tres Cantos de la J10 y SBA–Algeciras de la J11).
+Datos actualizados tras la **jornada 11** (provisional: faltan Leonesa–Valladolid de la J9 y Valladolid–Tres Cantos de la J10).
 
 ## Contenido
 
