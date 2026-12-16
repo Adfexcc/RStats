@@ -126,30 +126,30 @@ jornada,puesto,equipo
 9,13,Getafe
 9,14,Badajoz
 10,1,Melilla
-10,2,Cáceres
-10,3,Valladolid
+10,2,Valladolid
+10,3,Cáceres
 10,4,Morón
-10,5,Leonesa
-10,6,Toledo
+10,5,Toledo
+10,6,Leonesa
 10,7,Ponferrada
-10,8,Tres Cantos
+10,8,Algeciras
 10,9,Estudiantes
-10,10,Algeciras
-10,11,Jaén
+10,10,Jaén
+10,11,Tres Cantos
 10,12,SBA
 10,13,Getafe
 10,14,Badajoz
 11,1,Melilla
 11,2,Valladolid
 11,3,Cáceres
-11,4,Morón
-11,5,Toledo
+11,4,Toledo
+11,5,Morón
 11,6,Ponferrada
 11,7,Leonesa
 11,8,Jaén
-11,9,Tres Cantos
+11,9,Algeciras
 11,10,SBA
 11,11,Estudiantes
-11,12,Algeciras
-11,13,Getafe
+11,12,Getafe
+11,13,Tres Cantos
 11,14,Badajoz
